@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #EAFBFC;
+    color: #164E63;
+    line-height: 1.7;
+}
+
+.no {
+    display: block;
+    border: 10px black solid;
+    margin: 10px;
+    text-align: center;
+}
+
+a{
+    border-radius: 10px;
+    border: 2px #131625 solid;
+    color: #ffffff;
+    background-color: #3b3b3b;
+    text-align: center;
+    
+    vertical-align: middle;
+    padding: 4px;
+    margin-left: 60px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+a:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(8, 145, 178, 0.35);
+}
